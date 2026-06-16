@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title>Parvesh Bhatia — Category Manager · Classic Jewels &amp; Diamonds</title>
+<meta name="description" content="A category-manager case for Classic Jewels & Diamonds, read through the house's own traditions — Temple, Polki, Kolkata, Rajkot, Kuwaiti, Turkish, Italian — with Klaviyo and WhatsApp playbooks." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --velvet:#190a10;
+    --velvet-2:#250f18;
+    --velvet-3:#311420;
+    --garnet:#71203012;
+    --garnet-line:#6e2333;
+    --gold:#c9a455;
+    --gold-deep:#a67f34;
+    --gold-bright:#f2dc9a;
+    --ivory:#f3ead9;
+    --ivory-soft:#cdbfa8;
+    --diamond:#d6e9ef;
+    --maxw:1140px;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Jost', system-ui, sans-serif;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 700px at 78% -10%, #3a1622 0%, rgba(58,22,34,0) 55%),
+      radial-gradient(900px 600px at 0% 100%, #2a0f1a 0%, rgba(42,15,26,0) 60%),
+      var(--velvet);
+    color:var(--ivory);
+    font-family:var(--sans);
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--gold);color:var(--velvet);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px;}
+
+  /* ---------- shared type ---------- */
+  .eyebrow{
+    font-family:var(--sans);
+    font-weight:500;
+    font-size:12px;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:inline-flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.04;letter-spacing:.01em;}
+  .display{
+    font-size:clamp(44px,8.5vw,108px);
+    font-weight:300;
+  }
+  .shine{
+    background:linear-gradient(100deg,var(--gold-deep) 0%,var(--gold) 24%,var(--gold-bright) 46%,#fff8e6 52%,var(--gold-bright) 58%,var(--gold) 76%,var(--gold-deep) 100%);
+    background-size:280% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:sweep 7s ease-in-out infinite;
+  }
+  @keyframes sweep{0%,100%{background-position:120% 0;}50%{background-position:-20% 0;}}
+  .serif-em{font-family:var(--serif);font-style:italic;color:var(--gold-bright);font-weight:400;}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 26px;
+    background:linear-gradient(180deg,rgba(25,10,16,.86),rgba(25,10,16,0));
+    backdrop-filter:blur(2px);
+  }
+  .brandmark{display:flex;align-items:center;gap:12px;}
+  .crest{
+    width:30px;height:30px;flex:none;
+    border:1px solid var(--gold);border-radius:50%;
+    display:grid;place-items:center;
+    color:var(--gold);font-family:var(--serif);font-size:16px;
+    box-shadow:inset 0 0 14px rgba(201,164,85,.25);
+  }
+  .brandmark b{font-family:var(--serif);font-weight:500;font-size:18px;letter-spacing:.04em;}
+  .brandmark span{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--ivory-soft);display:block;margin-top:-2px;}
+  .nav-cta{
+    font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+    border:1px solid var(--garnet-line);color:var(--ivory);
+    padding:9px 18px;border-radius:30px;transition:.3s;
+  }
+  .nav-cta:hover{border-color:var(--gold);color:var(--gold-bright);}
+
+  /* ---------- hero ---------- */
+  header.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;}
+  #gem-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;}
+  .hero-veil{position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:radial-gradient(680px 540px at 70% 46%, rgba(25,10,16,0) 30%, rgba(25,10,16,.78) 78%);}
+  .hero-inner{position:relative;z-index:3;width:100%;}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+  .hero-tale{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.4vw,24px);color:var(--ivory-soft);margin:0 0 14px;}
+  .hero h1{margin:6px 0 22px;}
+  .hero-sub{font-size:clamp(15px,1.7vw,18px);color:var(--ivory-soft);max-width:30em;font-weight:300;}
+  .hero-name{
+    margin-top:30px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  }
+  .hero-name .nm{font-family:var(--serif);font-size:23px;color:var(--ivory);letter-spacing:.02em;}
+  .hero-name .role{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);border-left:1px solid var(--garnet-line);padding-left:16px;}
+  .hero-actions{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    font-family:var(--sans);font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    padding:14px 26px;border-radius:34px;transition:.3s;cursor:pointer;border:1px solid transparent;
+  }
+  .btn-gold{background:linear-gradient(120deg,var(--gold-deep),var(--gold) 50%,var(--gold-bright));color:#2a1107;font-weight:500;
+    box-shadow:0 8px 30px -10px rgba(201,164,85,.6);}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 38px -10px rgba(242,220,154,.7);}
+  .btn-ghost{border-color:var(--garnet-line);color:var(--ivory);}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-bright);}
+  .scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;
+    font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--ivory-soft);opacity:.7;
+    display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .scroll-hint .ln{width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:drop 2.4s ease-in-out infinite;}
+  @keyframes drop{0%,100%{opacity:.2;transform:scaleY(.6);}50%{opacity:1;transform:scaleY(1);}}
+
+  /* ---------- section frame ---------- */
+  section{position:relative;padding:104px 0;}
+  .section-head{max-width:760px;margin-bottom:54px;}
+  .section-head h2{font-size:clamp(30px,5vw,52px);margin:16px 0 18px;}
+  .section-head p{color:var(--ivory-soft);font-size:clamp(15px,1.7vw,18px);max-width:48em;}
+  .rule{height:1px;background:linear-gradient(90deg,var(--garnet-line),transparent);margin:0;border:0;}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ---------- intro / credentials ---------- */
+  .intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:54px;align-items:start;}
+  .intro-lead{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.35;color:var(--ivory);font-weight:300;}
+  .intro-lead b{color:var(--gold-bright);font-weight:500;font-style:italic;}
+  .intro-body{color:var(--ivory-soft);font-size:16px;margin-top:22px;}
+  .stat-stack{border-left:1px solid var(--garnet-line);padding-left:26px;display:flex;flex-direction:column;gap:26px;}
+  .stat .n{font-family:var(--serif);font-size:40px;color:var(--gold-bright);line-height:1;}
+  .stat .l{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory-soft);margin-top:6px;}
+  .chips{margin-top:30px;display:flex;flex-wrap:wrap;gap:9px;}
+  .chip{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ivory);
+    border:1px solid var(--garnet-line);border-radius:30px;padding:7px 15px;background:rgba(113,32,48,.12);}
+
+  /* ---------- traditions ---------- */
+  .trad-note{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;}
+  .gem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .gem{perspective:1200px;height:300px;cursor:pointer;}
+  .gem-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;
+    transition:transform .8s cubic-bezier(.2,.8,.2,1);}
+  .gem.flipped .gem-inner{transform:rotateY(180deg);}
+  .gem-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:4px;padding:24px 20px;
+    border:1px solid var(--garnet-line);
+    background:linear-gradient(165deg,var(--velvet-2),var(--velvet));
+    display:flex;flex-direction:column;overflow:hidden;}
+  .gem-face::before{content:"";position:absolute;inset:0;border-radius:4px;padding:1px;
+    background:linear-gradient(140deg,rgba(242,220,154,.5),rgba(110,35,51,0) 40%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+    -webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;}
+  .gem-front .facet{font-family:var(--serif);font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);}
+  .gem-front h3{font-size:30px;margin:auto 0 8px;}
+  .gem-front .ess{color:var(--ivory-soft);font-size:14px;}
+  .gem-front .flipcue{margin-top:16px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);opacity:.8;display:flex;align-items:center;gap:8px;}
+  .gem-glyph{position:absolute;top:18px;right:18px;font-family:var(--serif);font-size:42px;color:var(--gold);opacity:.16;line-height:1;}
+  .gem-back{transform:rotateY(180deg);background:linear-gradient(165deg,var(--velvet-3),var(--velvet-2));}
+  .gem-back h4{font-family:var(--serif);font-size:20px;color:var(--gold-bright);margin:0 0 8px;}
+  .gem-back .trad-txt{font-size:12.5px;color:var(--ivory-soft);line-height:1.5;}
+  .gem-back .cm{margin-top:auto;padding-top:12px;border-top:1px solid var(--garnet-line);font-size:12.5px;}
+  .gem-back .cm b{color:var(--gold);font-weight:500;display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:5px;}
+
+  /* ---------- playbook ---------- */
+  .play-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--garnet-line);border-left:1px solid var(--garnet-line);}
+  .play{padding:30px 30px 32px;border-right:1px solid var(--garnet-line);border-bottom:1px solid var(--garnet-line);position:relative;transition:background .4s;}
+  .play:hover{background:rgba(113,32,48,.14);}
+  .play .idx{font-family:var(--serif);font-size:14px;color:var(--gold);letter-spacing:.1em;}
+  .play h3{font-size:24px;margin:14px 0 10px;}
+  .play p{color:var(--ivory-soft);font-size:14.5px;margin:0;}
+
+  /* ---------- klaviyo flow ---------- */
+  .flow-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;}
+  .flow-canvas{position:relative;border:1px solid var(--garnet-line);border-radius:6px;background:
+    radial-gradient(500px 300px at 30% 0%,rgba(113,32,48,.22),transparent 70%),var(--velvet-2);padding:26px;}
+  .flow-node{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--garnet-line);border-radius:6px;
+    background:linear-gradient(160deg,var(--velvet-3),var(--velvet-2));margin-bottom:10px;position:relative;transition:.3s;}
+  .flow-node:hover{border-color:var(--gold);transform:translateX(4px);}
+  .flow-node .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold);flex:none;}
+  .flow-node .nlabel{font-size:14px;color:var(--ivory);}
+  .flow-node .ntag{margin-left:auto;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);opacity:.85;}
+  .flow-connector{width:1px;height:14px;background:linear-gradient(var(--gold),transparent);margin:0 auto 10px 22px;}
+  .flow-copy h2{font-size:clamp(28px,4.4vw,46px);margin-bottom:18px;}
+  .flow-copy p{color:var(--ivory-soft);font-size:16px;}
+  .flow-copy ul{list-style:none;padding:0;margin:22px 0 0;}
+  .flow-copy li{position:relative;padding-left:24px;margin-bottom:12px;color:var(--ivory);font-size:14.5px;}
+  .flow-copy li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg);}
+
+  /* ---------- whatsapp ---------- */
+  .wa-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;}
+  .phone{max-width:340px;margin:0 auto;border:1px solid var(--garnet-line);border-radius:30px;padding:14px;
+    background:linear-gradient(160deg,#2a0f18,#1c0a11);box-shadow:0 30px 70px -30px rgba(0,0,0,.8);}
+  .phone-top{display:flex;align-items:center;gap:10px;padding:6px 10px 14px;border-bottom:1px solid var(--garnet-line);margin-bottom:14px;}
+  .phone-top .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-deep));display:grid;place-items:center;color:#2a1107;font-family:var(--serif);font-weight:600;}
+  .phone-top .who b{font-family:var(--serif);font-size:15px;}
+  .phone-top .who span{font-size:10px;color:#7fd6a0;letter-spacing:.04em;}
+  .bubble{max-width:80%;padding:9px 13px;border-radius:14px;font-size:13px;margin-bottom:10px;line-height:1.45;}
+  .bubble.in{background:#2c1420;border:1px solid var(--garnet-line);border-bottom-left-radius:4px;color:var(--ivory);}
+  .bubble.out{background:#3a2a14;border:1px solid var(--gold-deep);margin-left:auto;border-bottom-right-radius:4px;color:var(--ivory);}
+  .bubble .t{font-size:9px;color:var(--ivory-soft);display:block;text-align:right;margin-top:3px;opacity:.6;}
+  .wa-copy h2{font-size:clamp(28px,4.4vw,46px);margin-bottom:18px;}
+  .wa-copy p{color:var(--ivory-soft);font-size:16px;}
+  .wa-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin-top:24px;}
+  .wa-item{font-size:14px;color:var(--ivory);}
+  .wa-item b{color:var(--gold-bright);font-weight:500;font-family:var(--serif);font-size:16px;display:block;}
+  .wa-item span{color:var(--ivory-soft);font-size:13px;}
+
+  /* ---------- timeline ---------- */
+  .tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--garnet-line);border-radius:6px;overflow:hidden;}
+  .tl-col{padding:30px 28px;border-right:1px solid var(--garnet-line);position:relative;background:linear-gradient(180deg,rgba(113,32,48,.08),transparent);}
+  .tl-col:last-child{border-right:0;}
+  .tl-col .days{font-family:var(--serif);font-size:46px;color:var(--gold);line-height:1;}
+  .tl-col .phase{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ivory-soft);margin:6px 0 18px;}
+  .tl-col ul{list-style:none;padding:0;margin:0;}
+  .tl-col li{font-size:14px;color:var(--ivory);padding:9px 0;border-top:1px solid var(--garnet-line);}
+
+  /* ---------- close ---------- */
+  .close{text-align:center;padding:120px 0 90px;}
+  .close .display{font-size:clamp(38px,7vw,82px);}
+  .close p{color:var(--ivory-soft);max-width:34em;margin:22px auto 36px;font-size:17px;}
+  .close-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  footer{border-top:1px solid var(--garnet-line);padding:36px 0;}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;color:var(--ivory-soft);font-size:12px;letter-spacing:.04em;}
+  .foot .hallmark{display:flex;align-items:center;gap:10px;font-family:var(--serif);color:var(--gold);}
+  .editable{color:var(--gold);border-bottom:1px dashed var(--gold-deep);}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:960px){
+    .hero-grid{grid-template-columns:1fr;}
+    .intro-grid{grid-template-columns:1fr;gap:34px;}
+    .gem-grid{grid-template-columns:repeat(2,1fr);}
+    .play-grid{grid-template-columns:1fr;}
+    .flow-wrap,.wa-wrap{grid-template-columns:1fr;}
+    .tl{grid-template-columns:1fr;}
+    .tl-col{border-right:0;border-bottom:1px solid var(--garnet-line);}
+    .tl-col:last-child{border-bottom:0;}
+    #gem-canvas{opacity:.55;}
+    .hero-veil{background:radial-gradient(700px 600px at 50% 40%, rgba(25,10,16,0) 20%, rgba(25,10,16,.82) 80%);}
+  }
+  @media(max-width:560px){
+    .gem-grid{grid-template-columns:1fr;}
+    .wa-list{grid-template-columns:1fr;}
+    section{padding:78px 0;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation-duration:.001ms!important;transition-duration:.001ms!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brandmark">
+    <div class="crest">P</div>
+    <div>
+      <b>Parvesh Bhatia</b>
+      <span>Category Manager · Application</span>
+    </div>
+  </div>
+  <a href="#contact" class="nav-cta">Let's talk</a>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <canvas id="gem-canvas"></canvas>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-tale">Every jewel has a tale —</p>
+          <span class="eyebrow">Classic Jewels &amp; Diamonds · Deira, Dubai</span>
+          <h1 class="display">So does every<br><span class="shine">category</span>.</h1>
+          <p class="hero-sub">I read a jewellery catalogue the way the Gold Souq does — by tradition, by audience, by gold weight. Here is the case for letting me own yours.</p>
+          <div class="hero-name">
+            <span class="nm">Parvesh Bhatia</span>
+            <span class="role">eCommerce · 5+ yrs · Dubai</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#traditions" class="btn btn-gold">See the catalogue case</a>
+            <a href="#playbook" class="btn btn-ghost">The playbook</a>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><span class="ln"></span></div>
+</header>
+
+<!-- ===================== INTRO ===================== -->
+<section id="intro">
+  <div class="wrap reveal">
+    <div class="intro-grid">
+      <div>
+        <span class="eyebrow">The short version</span>
+        <p class="intro-lead" style="margin-top:18px;">I've spent five years turning catalogues into revenue across <b>Shopify, Noon and Amazon</b> — in luxury fashion, where the product carries a story and the customer expects to be treated like it.</p>
+        <p class="intro-body">Classic Jewels isn't a generic store. It's Temple sets beside Polki, Kuwaiti gold beside Italian chains — each with its own buyer, its own price logic, its own season. A category manager here has to understand the <em>tradition</em> before the spreadsheet. I do both: the heritage and the funnel, the assortment and the ads, the showroom in Deira and the cart online — with the patience a high-AOV, trust-led purchase actually demands.</p>
+        <div class="chips">
+          <span class="chip">Shopify</span><span class="chip">Noon</span><span class="chip">Amazon</span>
+          <span class="chip">Meta Ads</span><span class="chip">Conversion Funnels</span><span class="chip">Klaviyo</span>
+          <span class="chip">WhatsApp Marketing</span><span class="chip">Arabic Localization</span><span class="chip">Team Lead</span>
+        </div>
+      </div>
+      <div class="stat-stack">
+        <div class="stat"><div class="n">5+ yrs</div><div class="l">e-commerce &amp; luxury ops</div></div>
+        <div class="stat"><div class="n">3</div><div class="l">platforms — Shopify · Noon · Amazon</div></div>
+        <div class="stat"><div class="n">2</div><div class="l">markets — UAE &amp; India, EN + AR</div></div>
+        <div class="stat"><div class="n">12</div><div class="l">collections, each a distinct category</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== TRADITIONS ===================== -->
+<section id="traditions">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="trad-note">◇ Tap a gem to turn it ◇</div>
+      <span class="eyebrow">The thesis</span>
+      <h2>Traditions are the category lens.</h2>
+      <p>Classic Jewels sells across twelve collections — and they are not the same business. A Polki bride and an Italian-chain buyer want different things, at different price logic, in a different season. Here's each tradition, what it means, and how I'd run it as a category.</p>
+    </div>
+
+    <div class="gem-grid reveal" id="gemGrid">
+      <!-- cards injected -->
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== PLAYBOOK ===================== -->
+<section id="playbook">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why my experience fits</span>
+      <h2>The category-manager playbook.</h2>
+      <p>Tradition tells you <em>what</em> to merchandise. Here's the operating craft behind <em>how</em> — and where my five years map directly onto this role.</p>
+    </div>
+    <div class="play-grid reveal">
+      <div class="play"><div class="idx">i.</div><h3>Assortment &amp; taxonomy</h3><p>A clean architecture across Diamonds, Polki, Gemstone, Gold and Coins — sliced by collection and by occasion. I've built and restructured exactly this kind of Shopify catalogue so customers (and search) find their way fast.</p></div>
+      <div class="play"><div class="idx">ii.</div><h3>Marketplace reach</h3><p>The .ae store is one channel. I've sold and grown on Noon and Amazon — the UAE marketplaces where high-intent jewellery and gifting demand already lives.</p></div>
+      <div class="play"><div class="idx">iii.</div><h3>Gold-rate-aware pricing</h3><p>For 21K Kuwaiti and 22K sets, price tracks the live rate. I'd tie assortment, merchandising and campaign timing to gold-rate movement — the way a souq house already thinks.</p></div>
+      <div class="play"><div class="idx">iv.</div><h3>Performance marketing &amp; funnels</h3><p>Meta Ads and conversion-funnel work are my daily craft — segmenting by collection and intent so a Polki ad and an Italian-chain ad never share a strategy.</p></div>
+      <div class="play"><div class="idx">v.</div><h3>UAE + India, EN + Arabic</h3><p>I've run Arabic adaptation for UAE audiences alongside India accounts. Classic Jewels speaks to both diaspora and Khaleeji buyers — localization isn't optional, it's conversion.</p></div>
+      <div class="play"><div class="idx">vi.</div><h3>Checkout &amp; ops backbone</h3><p>Payments, logistics and disputes (GoKwik, Razorpay, Telr, Aramex) — I've handled the unglamorous plumbing that quietly decides whether a high-AOV cart actually clears.</p></div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== KLAVIYO ===================== -->
+<section id="klaviyo">
+  <div class="wrap">
+    <div class="flow-wrap">
+      <div class="flow-canvas reveal">
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Welcome &amp; first-purchase nurture</span><span class="ntag">Onboarding</span></div>
+        <div class="flow-connector"></div>
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Browse abandonment — collection viewed</span><span class="ntag">Intent</span></div>
+        <div class="flow-connector"></div>
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Abandoned cart — white-glove, high AOV</span><span class="ntag">Recovery</span></div>
+        <div class="flow-connector"></div>
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Post-purchase — lifetime maintenance care</span><span class="ntag">Retention</span></div>
+        <div class="flow-connector"></div>
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Festival &amp; occasion — Akshaya Tritiya · Dhanteras · Eid</span><span class="ntag">Seasonal</span></div>
+        <div class="flow-connector"></div>
+        <div class="flow-node"><span class="dot"></span><span class="nlabel">Gold-rate &amp; VIP win-back</span><span class="ntag">Lifecycle</span></div>
+      </div>
+      <div class="flow-copy reveal">
+        <span class="eyebrow">Email &amp; SMS</span>
+        <h2>Klaviyo flows, built for a jeweller.</h2>
+        <p>A jewellery list behaves nothing like fashion — longer consideration, higher AOV, fewer but bigger moments. I'd build flows that respect that.</p>
+        <ul>
+          <li><strong>White-glove cart recovery.</strong> For a Polki set you don't blast a 10% code — you offer a showroom appointment or a call. Trust closes the sale.</li>
+          <li><strong>Lifetime-maintenance care.</strong> Classic Jewels already promises lifetime maintenance — a cleaning &amp; check-up flow turns that USP into repeat visits.</li>
+          <li><strong>Festival &amp; wedding calendar.</strong> Akshaya Tritiya, Dhanteras, Eid and wedding season segmented by collection and audience.</li>
+          <li><strong>Gold-rate interest.</strong> Opt-in alerts that nudge fence-sitters when the rate moves their way.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== WHATSAPP ===================== -->
+<section id="whatsapp">
+  <div class="wrap">
+    <div class="wa-wrap">
+      <div class="phone reveal">
+        <div class="phone-top">
+          <div class="av">C</div>
+          <div class="who"><b>Classic Jewels &amp; Diamonds</b><span>online · Deira showroom</span></div>
+        </div>
+        <div class="bubble out">New drop ✨ Temple collection just landed for wedding season. Want the catalogue?<span class="t">10:24</span></div>
+        <div class="bubble in">Yes please 🙏<span class="t">10:24</span></div>
+        <div class="bubble out">Here's the lookbook + today's 22K rate. Reply BOOK to reserve a bridal consultation in Deira.<span class="t">10:25</span></div>
+        <div class="bubble in">BOOK — Saturday?<span class="t">10:26</span></div>
+        <div class="bubble out">Saturday 4pm confirmed 💛 We'll keep the Polki sets aside for you.<span class="t">10:26</span></div>
+      </div>
+      <div class="wa-copy reveal">
+        <span class="eyebrow">Already your highest-intent channel</span>
+        <h2>WhatsApp, run like a category.</h2>
+        <p>Classic Jewels already lives on WhatsApp — it's right there on the site. I'd turn it from a contact button into a revenue engine, the way Gulf jewellers actually sell.</p>
+        <div class="wa-list">
+          <div class="wa-item"><b>Catalogue broadcasts</b><span>Collection drops &amp; festive launches, segmented by buyer.</span></div>
+          <div class="wa-item"><b>Showroom appointments</b><span>Bridal &amp; Polki consultations booked to the Deira store.</span></div>
+          <div class="wa-item"><b>Order &amp; repair status</b><span>Maintenance and delivery updates that build trust.</span></div>
+          <div class="wa-item"><b>Cart nudges</b><span>Higher open rates than email for high-AOV recovery.</span></div>
+          <div class="wa-item"><b>Gold-rate updates</b><span>Daily opt-in rate, a reason to stay subscribed.</span></div>
+          <div class="wa-item"><b>Click-to-WhatsApp ads</b><span>Meta campaigns that land straight in chat.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== 30-60-90 ===================== -->
+<section id="plan">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">If you shortlist me</span>
+      <h2>The first ninety days.</h2>
+      <p>What ownership looks like, concretely — from audit to a category that reports its own P&amp;L.</p>
+    </div>
+    <div class="tl reveal">
+      <div class="tl-col">
+        <div class="days">0–30</div><div class="phase">Listen &amp; audit</div>
+        <ul>
+          <li>Map all 12 collections to their real audiences &amp; price logic</li>
+          <li>Audit catalogue taxonomy, pricing vs gold rate, gaps</li>
+          <li>Baseline analytics, top sellers, drop-off points</li>
+          <li>Clean Klaviyo lists &amp; WhatsApp opt-in base</li>
+        </ul>
+      </div>
+      <div class="tl-col">
+        <div class="days">31–60</div><div class="phase">Build the engine</div>
+        <ul>
+          <li>Launch core Klaviyo flows + WhatsApp broadcast engine</li>
+          <li>Restructure category pages &amp; assortment</li>
+          <li>First Meta Ads tests, split by collection</li>
+          <li>Noon &amp; Amazon listing &amp; presence review</li>
+        </ul>
+      </div>
+      <div class="tl-col">
+        <div class="days">61–90</div><div class="phase">Scale &amp; report</div>
+        <ul>
+          <li>Festival &amp; wedding-season calendar live</li>
+          <li>Gold-rate-linked merchandising in motion</li>
+          <li>VIP &amp; Polki appointment funnel running</li>
+          <li>Weekly reporting with a category-level P&amp;L view</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule"/>
+
+<!-- ===================== CLOSE ===================== -->
+<section id="contact" class="close">
+  <div class="wrap reveal">
+    <span class="eyebrow" style="justify-content:center;">The ask</span>
+    <h2 class="display" style="margin:16px 0 0;">Let me own a<br><span class="shine">category</span>.</h2>
+    <p>I'm in Dubai, ready to start, and I already speak your catalogue's language. If this case earned a second look — I'd love to talk it through in person at Deira.</p>
+    <div class="close-actions">
+      <a href="mailto:parveshbhatia912@gmail.com?subject=Category%20Manager%20%E2%80%94%20Parvesh%20Bhatia" class="btn btn-gold">Email me</a>
+      <a href="https://wa.me/971521034574" class="btn btn-ghost">WhatsApp</a>
+    </div>
+    <p style="font-size:12px;margin-top:30px;opacity:.7;">Dubai · ready to start · <a href="mailto:parveshbhatia912@gmail.com" style="color:var(--gold);">parveshbhatia912@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="hallmark">◇ Parvesh Bhatia</div>
+    <div>Prepared for Classic Jewels &amp; Diamonds · Category Manager</div>
+    <div>Every jewel has a tale — so does every category.</div>
+  </div>
+</footer>
+
+<!-- ===================== TRADITION DATA + CARDS ===================== -->
+<script>
+  const traditions = [
+    { glyph:"卐", facet:"South India", name:"Temple", essence:"Sacred gold, made for deities & dancers.",
+      trad:"Born in South-Indian temples — antique-gold work depicting gods, goddesses and peacocks, set with rubies and emeralds, worn by Bharatanatyam dancers and brides.",
+      cm:"Sells on story and authenticity, not gold weight alone. I'd merchandise it to South-Indian brides and NRIs, lead with craftsmanship content, and price for keepsake value." },
+    { glyph:"◈", facet:"Mughal era", name:"Polki", essence:"Uncut diamonds, the heirloom way.",
+      trad:"Natural, uncut diamonds set in gold in the Mughal tradition — flat, raw stones with a soft glow. The soul of North-Indian bridal and the house's highest-value pieces.",
+      cm:"Highest AOV, longest consideration. A white-glove, appointment-led funnel: certificate-forward, financing options, retargeting over weeks — not a discount code." },
+    { glyph:"❈", facet:"Bengal", name:"Kolkata", essence:"Featherlight filigree gold.",
+      trad:"Bengal's signature — intricate, lightweight gold filigree, prized for fine handwork and delicacy.",
+      cm:"Design-led and light = perfect for online daily-wear and gifting. My lever for catalogue breadth and repeat purchase." },
+    { glyph:"✦", facet:"Gujarat", name:"Rajkot", essence:"Delicate detail at low weight.",
+      trad:"Gujarat's craft — fine, lightweight gold work that packs detail into a low gram weight.",
+      cm:"Margin-friendly and giftable. A natural hero for festive and entry-price assortments that bring new buyers in." },
+    { glyph:"◆", facet:"The Gulf", name:"Kuwaiti", essence:"Bold, high-karat statement gold.",
+      trad:"Big, lustrous 21K Gulf sets — the statement gold favoured by Khaleeji and Arab buyers for weddings and occasions.",
+      cm:"Price tracks the live rate. I'd tie assortment and campaigns to gold-rate movement and the wedding calendar, and court the walk-in Arab customer online too." },
+    { glyph:"❉", facet:"Ottoman", name:"Turkish", essence:"Ornate 22K, regional favourite.",
+      trad:"Ottoman-rooted patterns in rich 22K — ornate, distinctive and beloved across the region.",
+      cm:"A cross-cultural bridge. Position for both South-Asian and Arab audiences with Arabic-first creative." },
+    { glyph:"❖", facet:"Italy", name:"Italian", essence:"Modern, lustrous, light to wear.",
+      trad:"Italy's precision-made, lightweight lustrous chains — effortless, modern, daily-wear gold.",
+      cm:"My most e-commerce-native category: younger, design-first buyer. Built for Meta Ads and fast online conversion." },
+    { glyph:"❂", facet:"Heritage", name:"Antique", essence:"Matte nakshi, old-world character.",
+      trad:"Vintage-finish gold with nakshi detailing and oxidised tones — old-world character over shine.",
+      cm:"A storytelling category. Pairs beautifully with editorial content and festival gifting campaigns." },
+  ];
+
+  const grid = document.getElementById('gemGrid');
+  traditions.forEach(t=>{
+    const el = document.createElement('div');
+    el.className='gem';
+    el.innerHTML = `
+      <div class="gem-inner">
+        <div class="gem-face gem-front">
+          <div class="gem-glyph">${t.glyph}</div>
+          <div class="facet">${t.facet}</div>
+          <h3>${t.name}</h3>
+          <div class="ess">${t.essence}</div>
+          <div class="flipcue">◇ Turn for the tradition</div>
+        </div>
+        <div class="gem-face gem-back">
+          <h4>${t.name}</h4>
+          <div class="trad-txt">${t.trad}</div>
+          <div class="cm"><b>As your category manager</b>${t.cm}</div>
+        </div>
+      </div>`;
+    el.addEventListener('click',()=>el.classList.toggle('flipped'));
+    grid.appendChild(el);
+  });
+</script>
+
+<!-- ===================== REVEAL ON SCROLL ===================== -->
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+<!-- ===================== THREE.JS DIAMOND ===================== -->
+<script src="https://unpkg.com/three@0.134.0/build/three.min.js"></script>
+<script>
+(function(){
+  const canvas = document.getElementById('gem-canvas');
+  if(!canvas || !window.THREE) return;
+  let renderer;
+  try{
+    renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+  }catch(err){ canvas.style.display='none'; return; }
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+  camera.position.set(0, 0, 6.2);
+
+  // ---- procedural warm environment for refraction ----
+  const envCanvas = document.createElement('canvas');
+  envCanvas.width = 512; envCanvas.height = 256;
+  const ex = envCanvas.getContext('2d');
+  const grd = ex.createLinearGradient(0,0,0,256);
+  grd.addColorStop(0,   '#3a1622');
+  grd.addColorStop(0.42,'#71203c');
+  grd.addColorStop(0.55,'#f2dc9a');
+  grd.addColorStop(0.7, '#c9a455');
+  grd.addColorStop(1,   '#190a10');
+  ex.fillStyle = grd; ex.fillRect(0,0,512,256);
+  // a couple of bright glints
+  ex.fillStyle = 'rgba(255,248,230,0.9)';
+  ex.beginPath(); ex.ellipse(140,90,26,26,0,0,7); ex.fill();
+  ex.beginPath(); ex.ellipse(390,120,18,18,0,0,7); ex.fill();
+  const envTex = new THREE.CanvasTexture(envCanvas);
+  envTex.mapping = THREE.EquirectangularReflectionMapping;
+  let envMap = envTex;
+  try{
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    envMap = pmrem.fromEquirectangular(envTex).texture;
+  }catch(e){ /* fall back to raw equirect */ }
+  scene.environment = envMap;
+
+  // ---- brilliant-cut diamond geometry (non-indexed => faceted) ----
+  function makeBrilliant(N, R, tableR, crownH, pavH){
+    const pos = [];
+    const girdle=[], table=[];
+    for(let i=0;i<N;i++){
+      const a=(i/N)*Math.PI*2;
+      girdle.push([Math.cos(a)*R, 0, Math.sin(a)*R]);
+      table.push([Math.cos(a)*tableR, crownH, Math.sin(a)*tableR]);
+    }
+    const culet=[0,-pavH,0], tcenter=[0,crownH,0];
+    const tri=(a,b,c)=>{ pos.push(a[0],a[1],a[2], b[0],b[1],b[2], c[0],c[1],c[2]); };
+    for(let i=0;i<N;i++){
+      const ni=(i+1)%N;
+      tri(tcenter, table[ni], table[i]);          // table cap
+      tri(table[i], table[ni], girdle[ni]);        // crown facet a
+      tri(table[i], girdle[ni], girdle[i]);        // crown facet b
+      tri(girdle[i], girdle[ni], culet);           // pavilion
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos,3));
+    g.computeVertexNormals();
+    return g;
+  }
+
+  const geo = makeBrilliant(16, 1.0, 0.56, 0.42, 1.18);
+  const mat = new THREE.MeshPhysicalMaterial({
+    color:0xffffff, metalness:0, roughness:0.02,
+    transmission:1.0, thickness:1.6, ior:2.42,
+    reflectivity:1.0, clearcoat:1.0, clearcoatRoughness:0.02,
+    envMap: envMap, envMapIntensity:1.5, flatShading:true,
+    attenuationColor: new THREE.Color(0xffe9b8), attenuationDistance:3.2
+  });
+  const diamond = new THREE.Mesh(geo, mat);
+  diamond.scale.setScalar(1.55);
+  scene.add(diamond);
+
+  // faint gold edge wireframe overlay for definition
+  const edges = new THREE.LineSegments(
+    new THREE.EdgesGeometry(geo, 8),
+    new THREE.LineBasicMaterial({color:0xf2dc9a, transparent:true, opacity:0.18})
+  );
+  edges.scale.copy(diamond.scale);
+  scene.add(edges);
+
+  // moving lights = brilliance
+  const l1 = new THREE.PointLight(0xfff2cc, 1.4, 40); l1.position.set(4,3,4);
+  const l2 = new THREE.PointLight(0xff7a9a, 1.0, 40); l2.position.set(-4,-1,3);
+  const l3 = new THREE.PointLight(0xbfe3ff, 0.8, 40); l3.position.set(0,4,-3);
+  scene.add(l1,l2,l3);
+  scene.add(new THREE.AmbientLight(0x88607a, 0.6));
+
+  // gold dust particles
+  const COUNT = 90;
+  const pGeo = new THREE.BufferGeometry();
+  const parr = new Float32Array(COUNT*3);
+  for(let i=0;i<COUNT;i++){
+    parr[i*3]   = (Math.random()-0.5)*9;
+    parr[i*3+1] = (Math.random()-0.5)*6;
+    parr[i*3+2] = (Math.random()-0.5)*5 - 1;
+  }
+  pGeo.setAttribute('position', new THREE.BufferAttribute(parr,3));
+  const sprite = (function(){
+    const c=document.createElement('canvas'); c.width=c.height=32;
+    const g=c.getContext('2d');
+    const rg=g.createRadialGradient(16,16,0,16,16,16);
+    rg.addColorStop(0,'rgba(255,244,210,1)'); rg.addColorStop(.4,'rgba(242,220,154,.6)'); rg.addColorStop(1,'rgba(242,220,154,0)');
+    g.fillStyle=rg; g.fillRect(0,0,32,32); return new THREE.CanvasTexture(c);
+  })();
+  const pMat = new THREE.PointsMaterial({size:0.12, map:sprite, transparent:true, depthWrite:false, blending:THREE.AdditiveBlending, opacity:0.8});
+  const points = new THREE.Points(pGeo, pMat);
+  scene.add(points);
+
+  function resize(){
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if(canvas.width!==w || canvas.height!==h){
+      renderer.setSize(w,h,false);
+      camera.aspect = w/h; camera.updateProjectionMatrix();
+    }
+  }
+
+  // gentle parallax to pointer
+  let px=0, py=0, tx=0, ty=0;
+  window.addEventListener('pointermove', e=>{
+    px = (e.clientX/window.innerWidth - 0.5);
+    py = (e.clientY/window.innerHeight - 0.5);
+  });
+
+  let scrollY = 0;
+  window.addEventListener('scroll', ()=>{ scrollY = window.scrollY; }, {passive:true});
+
+  let t=0;
+  function frame(){
+    resize();
+    t += reduce ? 0.0 : 0.005;
+    tx += (px - tx)*0.05; ty += (py - ty)*0.05;
+
+    const spin = reduce ? 0.6 : (t + scrollY*0.0016);
+    diamond.rotation.y = spin;
+    diamond.rotation.x = -0.32 + ty*0.4;
+    diamond.rotation.z = tx*0.18;
+    edges.rotation.copy(diamond.rotation);
+
+    l1.position.x = Math.cos(t*1.3)*4.5; l1.position.z = Math.sin(t*1.3)*4.5;
+    l2.position.x = Math.cos(-t*0.9+2)*4; l2.position.y = Math.sin(-t*0.9)*3;
+
+    points.rotation.y = t*0.3;
+    pMat.opacity = 0.6 + Math.sin(t*2)*0.2;
+
+    // diamond drifts right on hero, follows pointer subtly
+    diamond.position.x = 1.6 + tx*0.6;
+    diamond.position.y = -ty*0.4;
+    edges.position.copy(diamond.position);
+
+    camera.lookAt(0,0,0);
+    renderer.render(scene, camera);
+    requestAnimationFrame(frame);
+  }
+  frame();
+})();
+</script>
+
+</body>
+</html>
